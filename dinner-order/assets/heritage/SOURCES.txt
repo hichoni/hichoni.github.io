@@ -1,0 +1,23 @@
+Heritage illustrations for Damatda
+Generated with the built-in image generation tool on 2026-11-27.
+These are AI reinterpretations of architecture and landscapes, not documentary photographs.
+See generation.json for the exact prompts. WebP conversion only changes file encoding.
+
+geumo-ink-v1.webp: Geumo Seowon, Gumi
+Reference photograph: Korea Tourism Organization, Park Seong-geun
+https://tong.visitkorea.or.kr/cms2/website/94/1056994.jpg
+KOGL Type 1 (attribution; commercial use and derivatives allowed).
+PhotoGallery API license: https://www.data.go.kr/data/15101914/openapi.do
+
+hahoe-ink-v1.webp: Hahoe Folk Village, Andong
+Reference: Bernard Gagnon, CC0
+https://commons.wikimedia.org/wiki/File:Hahoe_Folk_Village_02.jpg
+
+buseoksa-ink-v1.webp: Buseoksa, Yeongju
+Reference: Bernard Gagnon, CC0
+https://commons.wikimedia.org/wiki/File:Buseoksa_Temple_01.jpg
+
+bulguksa-ink-v1.webp: Bulguksa, Gyeongju
+Reference: lumoplank, CC0
+https://commons.wikimedia.org/wiki/File:Bulguksa_Temple,_Gyeongju_-_Bulguska2632.jpg
+CC0: https://creativecommons.org/publicdomain/zero/1.0/

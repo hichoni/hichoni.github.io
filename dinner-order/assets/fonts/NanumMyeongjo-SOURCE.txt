@@ -1,0 +1,8 @@
+Nanum Myeongjo Regular — NAVER / NHN Corporation
+Source: https://github.com/google/fonts/tree/main/ofl/nanummyeongjo
+License: SIL Open Font License 1.1 (included in NanumMyeongjo-OFL.txt)
+Retrieved: 2026-11-27
+
+The original regular TTF is losslessly repackaged as WOFF2 for local web delivery.
+Glyph outlines, names and metrics are unchanged. Used only for the default serif
+choice in the salon and brocade themes; the original theme is unchanged.
