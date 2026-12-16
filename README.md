@@ -2,4 +2,4 @@
 
 Production static output for the legacy /dinner-order/ entry. The original source repository remains private. Protected catalog data, orders and credentials are not included.
 
-Published application build: f1426dbff4585b8e. Source application merge: c274fa7fa45d0de996873fc16e7272c02bb13ee5.
+Published application build: 7b737ef9cf2b6085. Source application merge: ffb382a3917dfa254f429a6e50daf15297554be4.
